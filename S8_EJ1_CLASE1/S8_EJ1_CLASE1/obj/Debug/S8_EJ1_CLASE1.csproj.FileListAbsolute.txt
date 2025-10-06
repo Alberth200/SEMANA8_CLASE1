@@ -1,0 +1,8 @@
+C:\Users\UCLAB103\Downloads\S8_EJ1_CLASE1\S8_EJ1_CLASE1\bin\Debug\S8_EJ1_CLASE1.exe.config
+C:\Users\UCLAB103\Downloads\S8_EJ1_CLASE1\S8_EJ1_CLASE1\bin\Debug\S8_EJ1_CLASE1.exe
+C:\Users\UCLAB103\Downloads\S8_EJ1_CLASE1\S8_EJ1_CLASE1\bin\Debug\S8_EJ1_CLASE1.pdb
+C:\Users\UCLAB103\Downloads\S8_EJ1_CLASE1\S8_EJ1_CLASE1\obj\Debug\S8_EJ1_CLASE1.csproj.AssemblyReference.cache
+C:\Users\UCLAB103\Downloads\S8_EJ1_CLASE1\S8_EJ1_CLASE1\obj\Debug\S8_EJ1_CLASE1.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB103\Downloads\S8_EJ1_CLASE1\S8_EJ1_CLASE1\obj\Debug\S8_EJ1_CLASE1.exe
+C:\Users\UCLAB103\Downloads\S8_EJ1_CLASE1\S8_EJ1_CLASE1\obj\Debug\S8_EJ1_CLASE1.pdb
+C:\Users\UCLAB103\Downloads\S8_EJ1_CLASE1\S8_EJ1_CLASE1\obj\Debug\S8_EJ1_CLASE1.exe.config
